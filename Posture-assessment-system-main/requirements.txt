@@ -1,0 +1,9 @@
+PySide6>=6.8,<7
+SQLAlchemy>=2.0,<3
+openpyxl>=3.1,<4
+pytest>=8,<10
+pytest-qt>=4,<5
+pykinect_azure>=0.1
+opencv-python>=4.5
+numpy>=1.20
+
